@@ -148,6 +148,6 @@ I'm always interested in connecting with developers, exploring new opportunities
 ## 📄 License
 
 This project is created for personal portfolio and educational purposes.
-⭐ If you like this project, consider giving it a star!
+If you like this project, consider giving it a star ⭐!
 
 

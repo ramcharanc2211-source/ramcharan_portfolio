@@ -148,15 +148,6 @@ I'm always interested in connecting with developers, exploring new opportunities
 ## 📄 License
 
 This project is created for personal portfolio and educational purposes.
-
----
-
-\<p align="center">
-&#x20; \<b>Designed & Developed by Ram Charan\</b>
-&#x20; \<br>
-&#x20; Building ideas into meaningful digital experiences.
-&#x20; \<br>\<br>
-&#x20; ⭐ If you like this project, consider giving it a star!
-\</p>
+⭐ If you like this project, consider giving it a star!
 
 
